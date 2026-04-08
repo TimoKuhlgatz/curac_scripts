@@ -7,7 +7,7 @@ Helper module for the lecture "Computer- und roboter-assistierte Chirurgie" at L
 Install the helper module in your Python notebook environment by
 
 ```
-pip install https://github.com/TimoKuhlgatz/curac_scripts
+pip install git+https://github.com/TimoKuhlgatz/curac_scripts.git
 ```
 
 ## Contact
