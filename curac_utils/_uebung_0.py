@@ -4,6 +4,7 @@ import urllib.request
 from skimage import io, img_as_float
 from skimage.util import invert
 import numpy as np
+import os
 
 
 
@@ -24,20 +25,13 @@ class Uebung_0():
 
         :return: CT-Scan als Numpy array
         """
-        if use_lokal:
-            filename = r'curac_scripts/curac_utils/data/Renal_cyst_MRI.jpg'
-        else:
-            url = "https://upload.wikimedia.org/wikipedia/commons/7/7a/Renal_cyst_MRI.jpg"
-            # "https://commons.wikimedia.org/wiki/File:Renal_cyst_MRI.jpg",
-            filename = "480px-Renal_cyst_MRI.jpg"
+        base_dir = os.path.dirname(__file__)
+        filename = os.path.join(base_dir, 'data', 'Renal_cyst_MRI.jpg')
 
-            # WICHTIG: User-Agent setzen, sonst blockiert Wikimedia mit Error 403
-            opener = urllib.request.build_opener()
-            opener.addheaders = [('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)')]
-            urllib.request.install_opener(opener)
+        if not os.path.exists(filename):
+            raise FileNotFoundError(f"Die Datei wurde nicht gefunden unter: {filename}")
 
-            urllib.request.urlretrieve(url, filename)
-        print('Bild wurde erfolgreich geladen')
+        print(f'Bild {filename} wurde erfolgreich geladen')
 
         return img_as_float(io.imread(filename, as_gray=True))
 
