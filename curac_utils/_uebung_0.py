@@ -25,7 +25,7 @@ class Uebung_0():
         :return: CT-Scan als Numpy array
         """
         if use_lokal:
-            filename = r'curac_scripts\curac_utils\data\Renal_cyst_MRI.jpg'
+            filename = r'curac_scripts/curac_utils/data/Renal_cyst_MRI.jpg'
         else:
             url = "https://upload.wikimedia.org/wikipedia/commons/7/7a/Renal_cyst_MRI.jpg"
             # "https://commons.wikimedia.org/wiki/File:Renal_cyst_MRI.jpg",
