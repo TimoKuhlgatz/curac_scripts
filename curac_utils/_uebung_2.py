@@ -4,7 +4,7 @@ import urllib.request
 from skimage import io, img_as_ubyte, img_as_uint
 import numpy as np
 import pkg_resources
-
+import os
 
 class Uebung_2():
 
@@ -21,7 +21,13 @@ class Uebung_2():
         urllib.request.urlretrieve(
             "https://upload.wikimedia.org/wikipedia/commons/d/d7/Histo_Lungenpest.jpg", "Histo_Lungenpest.jpg")
 
-        img = img_as_ubyte(io.imread("Histo_Lungenpest.jpg", as_gray=False))
+        base_dir = os.path.dirname(__file__)
+        filename = os.path.join(base_dir, 'data', 'Histo_Lungenpest.jpg')
+
+        if not os.path.exists(filename):
+            raise FileNotFoundError(f"Die Datei wurde nicht gefunden unter: {filename}")
+
+        img = img_as_ubyte(io.imread(filename, as_gray=False))
 
         return img[:, :, 0], img[:, :, 1], img[:, :, 2]
 
