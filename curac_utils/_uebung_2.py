@@ -18,9 +18,6 @@ class Uebung_2():
         :return: [R, G, B] Liste von RGB-Farbkanälen
         """
 
-        urllib.request.urlretrieve(
-            "https://upload.wikimedia.org/wikipedia/commons/d/d7/Histo_Lungenpest.jpg", "Histo_Lungenpest.jpg")
-
         base_dir = os.path.dirname(__file__)
         filename = os.path.join(base_dir, 'data', 'Histo_Lungenpest.jpg')
 
