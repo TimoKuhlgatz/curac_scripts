@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ea81472a-9059-45c8-ac36-4741c1050d54" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/curac_utils/_uebung_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/curac_utils/_uebung_2.py" afterDir="false" />
-    </list>
+    <list default="true" id="ea81472a-9059-45c8-ac36-4741c1050d54" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -67,7 +65,7 @@
       <option name="presentableId" value="Default" />
       <updated>1776856012896</updated>
       <workItem from="1776856014684" duration="1133000" />
-      <workItem from="1776857160323" duration="585000" />
+      <workItem from="1776857160323" duration="1297000" />
     </task>
     <servers />
   </component>
